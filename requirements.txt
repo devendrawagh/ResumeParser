@@ -1,0 +1,6 @@
+pandas
+google-genai
+PyMuPDF
+python-docx
+python-dotenv
+pytest

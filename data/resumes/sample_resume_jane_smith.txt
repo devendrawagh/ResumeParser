@@ -1,0 +1,29 @@
+JANE SMITH
+Email: jane.smith@example.com | Phone: +1 (555) 987-6543 | Location: Austin, TX
+LinkedIn: linkedin.com/in/janesmith-sample | Portfolio: janesmith-ui.dev
+Work Authorization: Green Card
+
+PROFESSIONAL SUMMARY
+Creative Lead Frontend Engineer with 5 years of experience crafting interactive web applications, high-performance UI components, and design systems.
+
+WORK HISTORY
+
+Company 1: DesignLabs Studio | Lead Frontend Developer | 2021-Present
+- Architectural owner of modern React & TypeScript web application serving over 1M active monthly users.
+- Built reusable component library using TailwindCSS and Storybook, reducing UI development time by 30%.
+- Improved Lighthouse performance scores from 65 to 98 across core marketing pages.
+
+Company 2: Startup Spark | Frontend Developer | 2019-2021
+- Developed responsive Single Page Applications (SPAs) with Vue.js, HTML5, and SASS.
+- Collaborated with UX designers to translate Figma mockups into accessible UI components.
+
+SKILLS & COMPETENCIES
+- Technical Skills: JavaScript, TypeScript, React, Next.js, HTML5, CSS3, TailwindCSS
+- Tools & Frameworks: Vite, Webpack, Jest, Cypress, Figma, Git
+- Soft Skills: Cross-functional Collaboration, Mentorship, Communication
+- Domain Expertise: E-commerce, Web Applications, Frontend Performance Optimization
+
+EDUCATION & CERTIFICATIONS
+- Highest Degree: Bachelor of Science in Computer Science | University of Texas at Austin (2019)
+- Certifications: Meta Certified Frontend Developer
+- Languages: English (Native)

@@ -1,0 +1,26 @@
+# Environment Variables
+.env
+
+# Python Bytecode & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data Directories & Logs (keep folder structure via .gitkeep)
+data/output/*.csv
+!data/output/.gitkeep
+data/failed/*
+!data/failed/.gitkeep
+logs/*.log
+logs/*.csv
+!logs/.gitkeep
+
+# IDEs & Editor Configs
+.vscode/
+.idea/
+*.swp
+
+# Testing & Coverage
+.pytest_cache/
+.coverage

@@ -1,0 +1,32 @@
+JOHN DOE
+Email: john.doe@example.com | Phone: +1 (555) 123-4567 | Location: New York, NY
+LinkedIn: linkedin.com/in/johndoe-sample | GitHub: github.com/johndoe-sample | Portfolio: johndoe.dev
+Work Authorization: US Citizen
+
+PROFESSIONAL SUMMARY
+Passionate Senior Software Engineer with 8 years of experience building scalable backend microservices, cloud systems, and distributed databases. Proven track record leading engineering teams and optimizing system performance.
+
+WORK HISTORY
+
+Company 1: Acme Systems Corp | Senior Software Engineer | 2022-Present
+- Designed and implemented cloud-native microservices handling 50M+ daily API requests using Python and FastAPI.
+- Reduced database query latency by 40% through redis caching and query optimization.
+- Mentored junior engineers and led sprint planning in an Agile environment.
+
+Company 2: Beta Innovations LLC | Software Engineer | 2019-2022
+- Developed RESTful APIs and background worker queues using Python, PostgreSQL, and Celery.
+- Automated CI/CD deployment pipelines using Docker, Kubernetes, and GitHub Actions.
+
+Company 3: Gamma Tech Inc | Junior Developer | 2016-2019
+- Maintained legacy Django applications and integrated payment processing APIs.
+
+SKILLS & COMPETENCIES
+- Technical Skills: Python, SQL, Docker, Kubernetes, AWS, PostgreSQL, Redis, FastAPI, Django
+- Tools & Frameworks: Git, Linux, JIRA, Terraform, CI/CD
+- Soft Skills: Agile Methodology, Technical Leadership, Problem Solving
+- Domain Expertise: Cloud Computing, SaaS, Financial Systems
+
+EDUCATION & CERTIFICATIONS
+- Highest Degree: Master of Science in Computer Science | New York University (2016)
+- Certifications: AWS Certified Solutions Architect - Associate; Certified ScrumMaster (CSM)
+- Languages: English (Native), Spanish (Conversational)
