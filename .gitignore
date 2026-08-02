@@ -7,6 +7,9 @@ __pycache__/
 *.pyo
 *.pyd
 
+# Scratch files
+scratch/
+
 # Data Directories & Logs (keep folder structure via .gitkeep)
 data/output/*.csv
 !data/output/.gitkeep
